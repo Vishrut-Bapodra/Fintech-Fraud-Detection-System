@@ -15,7 +15,7 @@ def haversine_distance(lat1, lon1, lat2, lon2):
 
 
     dlat = lat2_rad - lat1_rad
-    dlon = lon2_rad - lon2_rad
+    dlon = lon2_rad - lon1_rad
 
     a = (math.sin(dlat / 2) ** 2 +
          math.cos(lat1_rad) * 
